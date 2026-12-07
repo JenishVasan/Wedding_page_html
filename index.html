@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>PRINTLAB.AU — Wedding &amp; Function Gifts</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-to-content-link" href="#MainContent">Skip to content</a>
+
+    <!-- HEADER -->
+    <header class="pl-header" data-pl-header>
+      <div class="pl-container">
+        <div class="pl-header__bar">
+          <div class="pl-header__mobile-left">
+            <button
+              type="button"
+              class="pl-header__icon-btn"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              aria-controls="pl-mobile-drawer"
+              data-pl-drawer-open
+            >
+              <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/>
+              </svg>
+            </button>
+          </div>
+
+          <a href="#top" class="pl-header__logo" aria-label="PRINTLAB.AU">
+            <span class="pl-header__wordmark"><span class="pl-header__wordmark-gold">PRINT</span>LAB.AU</span>
+          </a>
+
+          <nav class="pl-header__nav" aria-label="Main navigation">
+            <ul class="pl-header__nav-list">
+              <li><a href="#top" class="pl-header__nav-link is-active">HOME</a></li>
+              <li><a href="#pl-wedding-collection" class="pl-header__nav-link">WEDDINGS</a></li>
+              <li><a href="#pl-party-collection" class="pl-header__nav-link">PARTY &amp; EVENTS</a></li>
+              <li><a href="#pl-category-icons" class="pl-header__nav-link">SHOP</a></li>
+              <li><a href="#pl-how-it-works" class="pl-header__nav-link">ABOUT</a></li>
+              <li><a href="#pl-quote-form" class="pl-header__nav-link">CONTACT</a></li>
+            </ul>
+          </nav>
+
+          <div class="pl-header__actions">
+            <button
+              type="button"
+              class="pl-header__icon-btn"
+              aria-label="Open search"
+              aria-expanded="false"
+              aria-controls="pl-search-bar"
+              data-pl-search-toggle
+            >
+              <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+              </svg>
+            </button>
+
+            <a href="#pl-quote-form" class="pl-header__icon-btn" aria-label="Quote Bag">
+              <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+              </svg>
+            </a>
+
+            <a href="#pl-quote-form" class="pl-btn pl-btn--outline-gold pl-header__quote-btn">GET A QUOTE</a>
+          </div>
+        </div>
+      </div>
+
+      <div id="pl-search-bar" class="pl-header__search-panel" hidden data-pl-search-panel>
+        <div class="pl-container">
+          <form action="#pl-category-icons" method="get" role="search" class="pl-header__search-form">
+            <label for="pl-search-input" class="visually-hidden">Search Printlab.au</label>
+            <input id="pl-search-input" type="search" name="q" placeholder="Search custom gifts, signage, apparel..." class="pl-header__search-input">
+            <button type="submit" class="pl-btn pl-btn--primary">Search</button>
+            <button type="button" class="pl-header__icon-btn" aria-label="Close" data-pl-search-close>
+              <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </header>
+
+    <div id="pl-mobile-drawer" class="pl-header__drawer" hidden role="dialog" aria-modal="true" aria-label="Mobile Navigation" data-pl-drawer>
+      <div class="pl-header__drawer-backdrop" data-pl-drawer-close></div>
+      <div class="pl-header__drawer-panel">
+        <div class="pl-header__drawer-head">
+          <span class="pl-header__wordmark"><span class="pl-header__wordmark-gold">PRINT</span>LAB.AU</span>
+          <button type="button" class="pl-header__icon-btn" aria-label="Close" data-pl-drawer-close>
+            <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+            </svg>
+          </button>
+        </div>
+        <ul class="pl-header__drawer-nav">
+          <li><a href="#top" class="pl-header__drawer-link" data-pl-drawer-link>HOME</a></li>
+          <li><a href="#pl-wedding-collection" class="pl-header__drawer-link" data-pl-drawer-link>WEDDINGS</a></li>
+          <li><a href="#pl-party-collection" class="pl-header__drawer-link" data-pl-drawer-link>PARTY &amp; EVENTS</a></li>
+          <li><a href="#pl-category-icons" class="pl-header__drawer-link" data-pl-drawer-link>SHOP</a></li>
+          <li><a href="#pl-how-it-works" class="pl-header__drawer-link" data-pl-drawer-link>ABOUT</a></li>
+          <li><a href="#pl-quote-form" class="pl-header__drawer-link" data-pl-drawer-link>CONTACT</a></li>
+        </ul>
+        <div class="pl-header__drawer-cta">
+          <a href="#pl-quote-form" class="pl-btn pl-btn--primary" data-pl-drawer-link>
+            <span>GET A QUOTE</span>
+            <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <main id="MainContent" tabindex="-1">
+      <!-- 01 HERO BANNER -->
+      <section id="top" class="pl-hero" data-pl-hero aria-label="Hero showcase">
+        <div class="pl-hero__viewport">
+          <div class="pl-hero__track">
+            <div class="pl-hero__slide is-active" data-pl-hero-slide="0" aria-hidden="false">
+              <div class="pl-hero__media">
+                <img src="images/pl-hero-wedding-kiss.png" alt="Bride and groom embracing at an outdoor wedding reception" class="pl-hero__img" width="1920" height="900">
+                <div class="pl-hero__scrim" aria-hidden="true"></div>
+              </div>
+              <div class="pl-container pl-hero__content-wrap">
+                <div class="pl-hero__content">
+                  <span class="pl-eyebrow pl-eyebrow--lines pl-hero__eyebrow">PREMIUM</span>
+                  <h1 class="pl-hero-title">WEDDING &amp;<br>FUNCTION GIFTS</h1>
+                  <p class="pl-hero__description">
+                    Custom-branded gifts, apparel and event signage designed for weddings, receptions and special celebrations. Personalised, premium quality and tailored to your style.
+                  </p>
+                  <a href="#pl-wedding-collection" class="pl-btn pl-btn--primary">
+                    <span>EXPLORE OUR COLLECTION</span>
+                    <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="pl-hero__slide" data-pl-hero-slide="1" aria-hidden="true">
+              <div class="pl-hero__media">
+                <img src="images/pl-party-merch-display.png" alt="Branded polo shirt, cap, tote bag and water bottle" class="pl-hero__img" loading="lazy" width="1920" height="900">
+                <div class="pl-hero__scrim" aria-hidden="true"></div>
+              </div>
+              <div class="pl-container pl-hero__content-wrap">
+                <div class="pl-hero__content">
+                  <span class="pl-eyebrow pl-eyebrow--lines pl-hero__eyebrow">CORPORATE &amp; PARTIES</span>
+                  <h2 class="pl-hero-title">MEMORABLE<br>EVENT BRANDING</h2>
+                  <p class="pl-hero__description">
+                    Cohesive branded apparel, tote bags, drinkware and gift sets tailored to your event theme and schedule.
+                  </p>
+                  <a href="#pl-quote-form" class="pl-btn pl-btn--primary">
+                    <span>REQUEST A QUOTE</span>
+                    <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="pl-hero__arrow pl-hero__arrow--prev" aria-label="Previous" data-pl-hero-prev>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button type="button" class="pl-hero__arrow pl-hero__arrow--next" aria-label="Next" data-pl-hero-next>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+
+          <div class="pl-hero__dots" role="tablist" aria-label="Hero slides">
+            <button type="button" class="pl-hero__dot is-active" role="tab" aria-selected="true" aria-label="Slide 1" data-pl-hero-dot="0"></button>
+            <button type="button" class="pl-hero__dot" role="tab" aria-selected="false" aria-label="Slide 2" data-pl-hero-dot="1"></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 CATEGORY ICONS -->
+      <section id="pl-category-icons" class="pl-categories">
+        <div class="pl-container">
+          <div class="pl-categories__grid">
+            <div class="pl-categories__item">
+              <a href="#pl-wedding-collection" class="pl-categories__link">
+                <span class="pl-categories__icon-wrap">
+                  <img src="images/pl-icon-easel.png" alt="Event Signage" class="pl-categories__icon-img" loading="lazy" width="64" height="64">
+                </span>
+                <span class="pl-categories__label">EVENT<br>SIGNAGE</span>
+              </a>
+            </div>
+            <div class="pl-categories__item">
+              <a href="#pl-dual-occasions" class="pl-categories__link">
+                <span class="pl-categories__icon-wrap">
+                  <img src="images/pl-icon-gift.png" alt="Memorable Gifts" class="pl-categories__icon-img" loading="lazy" width="64" height="64">
+                </span>
+                <span class="pl-categories__label">MEMORABLE<br>GIFTS</span>
+              </a>
+            </div>
+            <div class="pl-categories__item">
+              <a href="#pl-wedding-collection" class="pl-categories__link">
+                <span class="pl-categories__icon-wrap">
+                  <img src="images/pl-icon-towels.png" alt="Napkins & Towels" class="pl-categories__icon-img" loading="lazy" width="64" height="64">
+                </span>
+                <span class="pl-categories__label">NAPKINS &amp;<br>TOWELS</span>
+              </a>
+            </div>
+            <div class="pl-categories__item">
+              <a href="#pl-party-collection" class="pl-categories__link">
+                <span class="pl-categories__icon-wrap">
+                  <img src="images/pl-icon-cap.png" alt="Hats & Apparel" class="pl-categories__icon-img" loading="lazy" width="64" height="64">
+                </span>
+                <span class="pl-categories__label">HATS &amp;<br>APPAREL</span>
+              </a>
+            </div>
+            <div class="pl-categories__item">
+              <a href="#pl-party-collection" class="pl-categories__link">
+                <span class="pl-categories__icon-wrap">
+                  <img src="images/pl-icon-tshirt.png" alt="Shirts & More" class="pl-categories__icon-img" loading="lazy" width="64" height="64">
+                </span>
+                <span class="pl-categories__label">SHIRTS &amp;<br>MORE</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 WEDDING COLLECTION -->
+      <section id="pl-wedding-collection" class="pl-wedding-col pl-scheme-ivory">
+        <div class="pl-container">
+          <div class="pl-wedding-col__wrap">
+            <div class="pl-wedding-col__content">
+              <span class="pl-eyebrow pl-eyebrow--lines">SHOP OUR</span>
+              <h2 class="pl-section-heading pl-wedding-col__heading">WEDDING COLLECTION</h2>
+              <div class="pl-wedding-col__desc"><p>Elegant, personalised and unforgettable.</p></div>
+              <div class="pl-wedding-col__cta">
+                <a href="#pl-quote-form" class="pl-btn pl-btn--primary">
+                  <span>SHOP WEDDING</span>
+                  <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="pl-wedding-col__mosaic">
+              <div class="pl-wedding-col__tile pl-wedding-col__tile--main">
+                <img src="images/pl-wedding-place-setting.png" alt="Embroidered A&M wedding napkin place setting" class="pl-wedding-col__img" loading="lazy" width="1000" height="1000">
+              </div>
+              <div class="pl-wedding-col__tile">
+                <img src="images/pl-wedding-towels.png" alt="Luxury stacked monogrammed wedding towels" class="pl-wedding-col__img" loading="lazy" width="800" height="600">
+              </div>
+              <div class="pl-wedding-col__tile">
+                <img src="images/pl-thank-you-gift-set.png" alt="Personalised wedding gift box, candle and thank you card" class="pl-wedding-col__img" loading="lazy" width="800" height="600">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 PARTY & EVENT COLLECTION SPLIT -->
+      <section id="pl-party-collection" class="pl-party-col pl-scheme-dark">
+        <div class="pl-party-col__grid">
+          <div class="pl-party-col__media">
+            <img src="images/pl-party-merch-display.png" alt="Custom branded polo, cap, tote bag and water bottle display" class="pl-party-col__img" loading="lazy" width="1400" height="900">
+          </div>
+          <div class="pl-party-col__panel">
+            <div class="pl-party-col__panel-inner">
+              <span class="pl-eyebrow pl-eyebrow--lines pl-party-col__eyebrow">SHOP OUR</span>
+              <h2 class="pl-section-heading pl-party-col__heading">PARTY &amp; EVENT<br>COLLECTION</h2>
+              <div class="pl-party-col__desc"><p>Branded gifts, apparel and signage for birthdays, corporate events, and celebrations.</p></div>
+              <div class="pl-party-col__cta">
+                <a href="#pl-quote-form" class="pl-btn pl-btn--primary">
+                  <span>SHOP PARTY &amp; EVENTS</span>
+                  <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 HOW IT WORKS -->
+      <section id="pl-how-it-works" class="pl-process pl-scheme-ivory">
+        <div class="pl-container">
+          <div class="pl-section-header">
+            <span class="pl-eyebrow pl-eyebrow--lines">HOW IT WORKS</span>
+            <h2 class="pl-section-heading">SIMPLE. CUSTOM. MEMORABLE.</h2>
+          </div>
+
+          <div class="pl-process__grid">
+            <div class="pl-process__step">
+              <div class="pl-process__icon-row">
+                <div class="pl-process__icon-wrap">
+                  <img src="images/pl-icon-step-chat.png" alt="Get in touch" class="pl-process__icon-img" loading="lazy" width="80" height="80">
+                </div>
+                <span class="pl-process__arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                </span>
+              </div>
+              <h3 class="pl-card-title pl-process__title">1. GET IN TOUCH</h3>
+              <p class="pl-process__desc">Share your vision or request a quote.</p>
+            </div>
+
+            <div class="pl-process__step">
+              <div class="pl-process__icon-row">
+                <div class="pl-process__icon-wrap">
+                  <img src="images/pl-icon-step-design.png" alt="We design" class="pl-process__icon-img" loading="lazy" width="80" height="80">
+                </div>
+                <span class="pl-process__arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                </span>
+              </div>
+              <h3 class="pl-card-title pl-process__title">2. WE DESIGN</h3>
+              <p class="pl-process__desc">Our team prepares your personalised mockup.</p>
+            </div>
+
+            <div class="pl-process__step">
+              <div class="pl-process__icon-row">
+                <div class="pl-process__icon-wrap">
+                  <img src="images/pl-icon-step-print.png" alt="We print" class="pl-process__icon-img" loading="lazy" width="80" height="80">
+                </div>
+                <span class="pl-process__arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                </span>
+              </div>
+              <h3 class="pl-card-title pl-process__title">3. WE PRINT</h3>
+              <p class="pl-process__desc">Premium quality, on time, every time.</p>
+            </div>
+
+            <div class="pl-process__step">
+              <div class="pl-process__icon-row">
+                <div class="pl-process__icon-wrap">
+                  <img src="images/pl-icon-step-celebrate.png" alt="You celebrate" class="pl-process__icon-img" loading="lazy" width="80" height="80">
+                </div>
+              </div>
+              <h3 class="pl-card-title pl-process__title">4. YOU CELEBRATE</h3>
+              <p class="pl-process__desc">Beautiful gifts for life's special moments.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 DUAL OCCASION SPLIT -->
+      <section id="pl-dual-occasions" class="pl-dual-occ">
+        <div class="pl-dual-occ__grid">
+          <article class="pl-dual-occ__card pl-scheme-ivory">
+            <div class="pl-dual-occ__media">
+              <img src="images/pl-wedding-welcome-display.png" alt="Wedding welcome sign on easel" class="pl-dual-occ__img" loading="lazy" width="1000" height="1000">
+            </div>
+            <div class="pl-dual-occ__panel">
+              <div class="pl-dual-occ__panel-inner">
+                <span class="pl-eyebrow pl-eyebrow--lines pl-dual-occ__eyebrow">PERFECT FOR</span>
+                <h2 class="pl-feature-heading pl-dual-occ__heading">WEDDINGS &amp;<br>RECEPTIONS</h2>
+                <p class="pl-dual-occ__desc">From welcome signage to personalised favors, we help you create a cohesive and elegant celebration.</p>
+                <div class="pl-dual-occ__cta">
+                  <a href="#pl-quote-form" class="pl-btn pl-btn--primary">
+                    <span>EXPLORE WEDDING</span>
+                    <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pl-dual-occ__card pl-scheme-beige is-img-right">
+            <div class="pl-dual-occ__media">
+              <img src="images/pl-gift-collection.png" alt="Black A&M tote bag, gift box and water bottle" class="pl-dual-occ__img" loading="lazy" width="1000" height="1000">
+            </div>
+            <div class="pl-dual-occ__panel">
+              <div class="pl-dual-occ__panel-inner">
+                <span class="pl-eyebrow pl-eyebrow--lines pl-dual-occ__eyebrow">ALSO PERFECT FOR</span>
+                <h2 class="pl-feature-heading pl-dual-occ__heading">BIRTHDAYS,<br>CORPORATE EVENTS<br>&amp; SPECIAL OCCASIONS</h2>
+                <p class="pl-dual-occ__desc">Branded merchandise, custom gifts and event signage for every celebration.</p>
+                <div class="pl-dual-occ__cta">
+                  <a href="#pl-quote-form" class="pl-btn pl-btn--primary">
+                    <span>EXPLORE PARTY &amp; EVENTS</span>
+                    <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 07 GET A PERSONALISED QUOTE -->
+      <section id="pl-quote-form" class="pl-quote pl-scheme-dark" data-pl-quote-form>
+        <div class="pl-container">
+          <div class="pl-section-header">
+            <span class="pl-eyebrow pl-eyebrow--lines">GET A PERSONALISED QUOTE</span>
+            <h2 class="pl-section-heading pl-section-heading--large">Tell Us About Your Event</h2>
+            <div class="pl-section-description"><p>Share a few details and we'll send you a tailored quote.</p></div>
+          </div>
+
+          <div class="pl-quote__form-wrap">
+            <form class="pl-quote__form" novalidate>
+              <div class="pl-quote__status pl-quote__status--success" role="status" hidden data-pl-preview-success>
+                <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Thank you! Your quote request has been received. Our team will send your tailored quote shortly.</span>
+              </div>
+              <div class="pl-quote__client-error" role="alert" hidden data-pl-quote-error></div>
+
+              <div class="pl-quote__grid">
+                <div class="pl-quote__field">
+                  <label for="PlEventType" class="pl-quote__label">
+                    Event Type <span class="pl-quote__req" aria-hidden="true">*</span>
+                  </label>
+                  <div class="pl-quote__control-wrap">
+                    <select id="PlEventType" class="pl-quote__input pl-quote__select" required data-pl-required>
+                      <option value="">Select event type</option>
+                      <option value="Wedding">Wedding</option>
+                      <option value="Engagement">Engagement</option>
+                      <option value="Birthday Party">Birthday Party</option>
+                      <option value="Corporate Event">Corporate Event</option>
+                      <option value="Anniversary">Anniversary</option>
+                      <option value="Special Function">Special Function</option>
+                    </select>
+                    <span class="pl-quote__chevron" aria-hidden="true">
+                      <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="pl-quote__field">
+                  <label for="PlEventDate" class="pl-quote__label">Event Date</label>
+                  <div class="pl-quote__control-wrap">
+                    <input id="PlEventDate" type="text" placeholder="DD / MM / YYYY" class="pl-quote__input pl-quote__date-input" data-pl-date-text>
+                    <input type="date" class="pl-quote__native-date" aria-label="Choose event date" tabindex="-1" data-pl-date-native>
+                    <button type="button" class="pl-quote__date-btn" aria-label="Open calendar" data-pl-date-trigger>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="pl-quote__field">
+                  <label for="PlProducts" class="pl-quote__label">
+                    Products Interested In <span class="pl-quote__req" aria-hidden="true">*</span>
+                  </label>
+                  <div class="pl-quote__control-wrap">
+                    <select id="PlProducts" class="pl-quote__input pl-quote__select" required data-pl-required>
+                      <option value="">Select products</option>
+                      <option value="Event Signage">Event Signage</option>
+                      <option value="Memorable Gifts">Memorable Gifts</option>
+                      <option value="Napkins & Towels">Napkins &amp; Towels</option>
+                      <option value="Hats & Apparel">Hats &amp; Apparel</option>
+                      <option value="Shirts & More">Shirts &amp; More</option>
+                      <option value="Full Event Package">Full Event Package</option>
+                    </select>
+                    <span class="pl-quote__chevron" aria-hidden="true">
+                      <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="pl-quote__field">
+                  <label for="PlQuantity" class="pl-quote__label">Estimated Quantity</label>
+                  <div class="pl-quote__control-wrap">
+                    <select id="PlQuantity" class="pl-quote__input pl-quote__select">
+                      <option value="">Select quantity</option>
+                      <option value="10 - 25">10 - 25</option>
+                      <option value="25 - 50">25 - 50</option>
+                      <option value="50 - 100">50 - 100</option>
+                      <option value="100 - 250">100 - 250</option>
+                      <option value="250+">250+</option>
+                    </select>
+                    <span class="pl-quote__chevron" aria-hidden="true">
+                      <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="pl-quote__field">
+                  <label for="PlRequirements" class="pl-quote__label">Your Requirements</label>
+                  <textarea id="PlRequirements" rows="3" placeholder="e.g. theme, customisation, other details..." class="pl-quote__input pl-quote__textarea"></textarea>
+                </div>
+
+                <div class="pl-quote__submit-col">
+                  <button type="submit" class="pl-btn pl-btn--primary pl-quote__submit-btn">
+                    <span>REQUEST A QUOTE</span>
+                    <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- 08 TESTIMONIALS -->
+      <section id="pl-testimonials" class="pl-testimonials pl-scheme-ivory" data-pl-testimonials>
+        <div class="pl-container">
+          <div class="pl-section-header">
+            <span class="pl-eyebrow pl-eyebrow--lines">KIND WORDS</span>
+            <h2 class="pl-section-heading">WHAT OUR CLIENTS SAY</h2>
+          </div>
+
+          <div class="pl-testimonials__stage">
+            <button type="button" class="pl-testimonials__arrow" aria-label="Previous" data-pl-test-prev>
+              <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+
+            <div class="pl-testimonials__viewport">
+              <div class="pl-testimonials__track">
+                <article class="pl-testimonials__card" data-pl-test-card>
+                  <div class="pl-testimonials__stars" aria-label="5 out of 5 stars">
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                  </div>
+                  <blockquote class="pl-testimonials__quote">
+                    &ldquo;Absolutely stunning quality and service. Our wedding signage looked incredible!&rdquo;
+                  </blockquote>
+                  <cite class="pl-testimonials__name">&ndash; Sarah &amp; James</cite>
+                </article>
+
+                <article class="pl-testimonials__card" data-pl-test-card>
+                  <div class="pl-testimonials__stars" aria-label="5 out of 5 stars">
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                  </div>
+                  <blockquote class="pl-testimonials__quote">
+                    &ldquo;The team at Printlab made our event so easy. Everything was perfect, from design to delivery.&rdquo;
+                  </blockquote>
+                  <cite class="pl-testimonials__name">&ndash; Emily R.</cite>
+                </article>
+
+                <article class="pl-testimonials__card" data-pl-test-card>
+                  <div class="pl-testimonials__stars" aria-label="5 out of 5 stars">
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                  </div>
+                  <blockquote class="pl-testimonials__quote">
+                    &ldquo;Professional, fast and the products were even better than we expected. Highly recommend!&rdquo;
+                  </blockquote>
+                  <cite class="pl-testimonials__name">&ndash; Michael T.</cite>
+                </article>
+
+                <article class="pl-testimonials__card" data-pl-test-card>
+                  <div class="pl-testimonials__stars" aria-label="5 out of 5 stars">
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                  </div>
+                  <blockquote class="pl-testimonials__quote">
+                    &ldquo;Our embroidered linen napkins and welcome board tied the entire reception together effortlessly.&rdquo;
+                  </blockquote>
+                  <cite class="pl-testimonials__name">&ndash; Olivia &amp; Liam</cite>
+                </article>
+
+                <article class="pl-testimonials__card" data-pl-test-card>
+                  <div class="pl-testimonials__stars" aria-label="5 out of 5 stars">
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                  </div>
+                  <blockquote class="pl-testimonials__quote">
+                    &ldquo;Ordered custom tote bags and polos for our corporate gala. Crisp branding and prompt turnaround.&rdquo;
+                  </blockquote>
+                  <cite class="pl-testimonials__name">&ndash; Daniel K.</cite>
+                </article>
+
+                <article class="pl-testimonials__card" data-pl-test-card>
+                  <div class="pl-testimonials__stars" aria-label="5 out of 5 stars">
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                    <svg class="pl-testimonials__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.45l-5.87 3.09 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"/></svg>
+                  </div>
+                  <blockquote class="pl-testimonials__quote">
+                    &ldquo;Every guest kept asking where we got our personalised thank-you candles. Truly memorable keepsakes.&rdquo;
+                  </blockquote>
+                  <cite class="pl-testimonials__name">&ndash; Charlotte W.</cite>
+                </article>
+              </div>
+            </div>
+
+            <button type="button" class="pl-testimonials__arrow" aria-label="Next" data-pl-test-next>
+              <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="pl-footer" data-pl-footer>
+      <div class="pl-container">
+        <div class="pl-footer__grid">
+          <div class="pl-footer__brand">
+            <a href="#top" class="pl-footer__logo" aria-label="PRINTLAB.AU">
+              <span class="pl-footer__wordmark"><span class="pl-footer__wordmark-gold">PRINT</span>LAB.AU</span>
+            </a>
+            <p class="pl-footer__about">
+              Custom-branded wedding signage, personalised event gifts, embroidered linens, and bespoke keepsakes crafted for celebrations across Australia.
+            </p>
+            <div class="pl-footer__social">
+              <a href="#top" class="pl-footer__social-link" aria-label="Instagram">
+                <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#top" class="pl-footer__social-link" aria-label="Facebook">
+                <svg class="pl-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+              </a>
+              <a href="#top" class="pl-footer__social-link" aria-label="Pinterest">
+                <svg class="pl-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.21-5.13 1.21-5.13s-.31-.62-.31-1.53c0-1.43.83-2.5 1.86-2.5.88 0 1.3.66 1.3 1.45 0 .88-.56 2.2-.85 3.43-.24 1.02.51 1.85 1.52 1.85 1.83 0 3.24-1.93 3.24-4.71 0-2.46-1.77-4.18-4.29-4.18-2.92 0-4.64 2.19-4.64 4.46 0 .88.34 1.83.76 2.34.08.1.1.19.07.29-.08.32-.25 1.02-.29 1.16-.04.19-.15.23-.34.14-1.27-.59-2.06-2.45-2.06-3.94 0-3.21 2.33-6.16 6.72-6.16 3.53 0 6.27 2.51 6.27 5.87 0 3.51-2.21 6.33-5.28 6.33-1.03 0-2-.54-2.33-1.17l-.63 2.42c-.23.88-.85 1.99-1.27 2.67.96.3 1.97.46 3.02.46 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+              </a>
+              <a href="#top" class="pl-footer__social-link" aria-label="LinkedIn">
+                <svg class="pl-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5A1.96 1.96 0 0 0 3.28 5.46C3.28 6.54 4.15 7.42 5.25 7.42C6.34 7.42 7.22 6.54 7.22 5.46A1.96 1.96 0 0 0 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.21 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/></svg>
+              </a>
+            </div>
+            <div class="pl-footer__brand-cta">
+              <a href="#pl-quote-form" class="pl-btn pl-btn--outline-gold pl-footer__quote-btn">
+                <span>GET A QUOTE</span>
+                <svg class="pl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <details class="pl-footer__col" open data-pl-footer-accordion>
+            <summary class="pl-footer__col-title">
+              <span>Collections</span>
+              <span class="pl-footer__col-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </span>
+            </summary>
+            <ul class="pl-footer__col-list">
+              <li><a href="#pl-wedding-collection" class="pl-footer__col-link">Weddings Collection</a></li>
+              <li><a href="#pl-party-collection" class="pl-footer__col-link">Party &amp; Event Collection</a></li>
+              <li><a href="#pl-category-icons" class="pl-footer__col-link">Event Signage</a></li>
+              <li><a href="#pl-dual-occasions" class="pl-footer__col-link">Memorable Gifts</a></li>
+              <li><a href="#pl-wedding-collection" class="pl-footer__col-link">Napkins &amp; Towels</a></li>
+              <li><a href="#pl-party-collection" class="pl-footer__col-link">Hats &amp; Apparel</a></li>
+              <li><a href="#pl-party-collection" class="pl-footer__col-link">Shirts &amp; More</a></li>
+            </ul>
+          </details>
+
+          <details class="pl-footer__col" open data-pl-footer-accordion>
+            <summary class="pl-footer__col-title">
+              <span>Pages &amp; Info</span>
+              <span class="pl-footer__col-chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </span>
+            </summary>
+            <ul class="pl-footer__col-list">
+              <li><a href="#top" class="pl-footer__col-link">Home</a></li>
+              <li><a href="#pl-how-it-works" class="pl-footer__col-link">About Printlab.au</a></li>
+              <li><a href="#pl-how-it-works" class="pl-footer__col-link">How It Works</a></li>
+              <li><a href="#pl-dual-occasions" class="pl-footer__col-link">Corporate &amp; Bulk Orders</a></li>
+              <li><a href="#pl-testimonials" class="pl-footer__col-link">Client Reviews</a></li>
+              <li><a href="#pl-quote-form" class="pl-footer__col-link">Request a Quote</a></li>
+              <li><a href="#pl-quote-form" class="pl-footer__col-link">Contact Us</a></li>
+            </ul>
+          </details>
+
+          <div class="pl-footer__connect">
+            <h3 class="pl-footer__connect-title">Get In Touch</h3>
+            <ul class="pl-footer__contact-list">
+              <li>
+                <svg class="pl-footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <a href="mailto:quotes@printlab.au" class="pl-footer__col-link">quotes@printlab.au</a>
+              </li>
+              <li>
+                <svg class="pl-footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                <span>Serving Events Australia-Wide</span>
+              </li>
+              <li>
+                <svg class="pl-footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                <span>Mon &ndash; Fri: 9:00 AM &ndash; 5:30 PM AEST</span>
+              </li>
+            </ul>
+
+            <div class="pl-footer__newsletter">
+              <h4 class="pl-footer__newsletter-title">Stay Inspired</h4>
+              <p class="pl-footer__newsletter-copy">Receive seasonal lookbooks, wedding inspiration &amp; event gifting guides.</p>
+              <form class="pl-footer__newsletter-form" data-pl-newsletter novalidate>
+                <div class="pl-footer__newsletter-row">
+                  <label for="PlNewsletterEmail" class="visually-hidden">Email address</label>
+                  <input id="PlNewsletterEmail" type="email" required placeholder="Enter your email" class="pl-footer__newsletter-input" data-pl-newsletter-input>
+                  <button type="submit" class="pl-btn pl-btn--primary pl-footer__newsletter-btn">Subscribe</button>
+                </div>
+                <p class="pl-footer__newsletter-status" role="status" hidden data-pl-newsletter-status></p>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="pl-footer__bottom">
+          <p class="pl-footer__copyright">
+            &copy; 2026 PRINTLAB.AU &mdash; Custom gifts. Memorable moments.
+          </p>
+          <ul class="pl-footer__policies">
+            <li><a href="#pl-quote-form" class="pl-footer__policy-link">Privacy Policy</a></li>
+            <li><a href="#pl-quote-form" class="pl-footer__policy-link">Terms &amp; Conditions</a></li>
+            <li><a href="#pl-how-it-works" class="pl-footer__policy-link">Shipping &amp; Turnaround</a></li>
+            <li><a href="#top" class="pl-footer__policy-link pl-footer__back-top">Back to Top &uarr;</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

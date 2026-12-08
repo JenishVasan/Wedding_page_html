@@ -459,6 +459,7 @@ a {
 
 .pl-header__search-input {
   flex: 1;
+  min-width: 0;
   height: 44px;
   padding: 0 14px;
   background: rgba(255, 255, 255, 0.08);
@@ -466,6 +467,11 @@ a {
   border-radius: var(--pl-card-radius);
   color: #FFFFFF;
   font-size: 14px;
+}
+
+.pl-header__search-form .pl-btn,
+.pl-header__search-form .pl-header__icon-btn {
+  flex-shrink: 0;
 }
 
 .pl-header__drawer[hidden] {
@@ -1705,6 +1711,9 @@ a {
   .pl-header__bar { gap: 8px; }
   .pl-header__actions { gap: 4px; }
   .pl-header__wordmark { font-size: 17px; }
+  .pl-header__search-form { gap: 8px; }
+  .pl-header__search-input { padding: 0 12px; font-size: 13px; }
+  .pl-header__search-form .pl-btn { padding: 10px 16px; font-size: 12px; }
 
   .pl-hero__viewport { height: clamp(510px, 78svh, 580px); }
   .pl-hero__track { height: 100%; }
